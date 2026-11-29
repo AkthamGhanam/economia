@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Economía interactiva — AKTHAM</title>
+<meta name="description" content="Tablas, gráficas y dashboards interactivos para estudiar economía, organizados por la ruta de consultor en economía y tecnología.">
+<link rel="icon" href="assets/img/favicon-32x32.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/css/aktham.css">
+<script src="assets/js/temario.js"></script>
+<script src="assets/js/core.js"></script>
+</head>
+<body>
+<div class="hero"><div class="hero-in">
+  <div>
+    <span class="ante">AKTHAM · Economía × Tecnología</span>
+    <h1>Economía interactiva</h1>
+    <p class="lead">Cada fórmula y cada gráfica de lo que estoy estudiando, con valores que puedes cambiar y ver actualizarse en tiempo real. Organizado por la ruta de consultor: etapa, paso y tema.</p>
+    <p style="margin-top:22px"><a class="btn" style="padding:10px 18px;font-size:13px;text-decoration:none" href="etapa-1/paso-1/index.html">Empezar por Micro y Macro →</a></p>
+  </div>
+  <img class="logo" src="assets/img/AKTHAM_Imagotipo_Vertical_Blanco_SinFondo.svg" alt="AKTHAM">
+</div></div>
+<div class="wrap" id="ruta"></div>
+<script>
+(function () {
+  const box = document.getElementById("ruta");
+  box.innerHTML = TEMARIO.etapas.map((e) => `<div class="etapa"><h2><span class="num">Etapa ${e.n} · ${e.meses}</span>${AK.esc(e.titulo)}</h2><div class="pasos">` +
+    e.pasos.map((p) => {
+      const activo = p.estado === "activo";
+      const nTemas = activo ? p.partes.reduce((s, x) => s + x.temas.length, 0) : 0;
+      return `<${activo ? `a href="${p.dir}index.html"` : "div"} class="tarjeta${activo ? "" : " prox"}"><span class="estado">${activo ? `Disponible · ${nTemas} temas` : "Próximamente"}</span><h3>Paso ${p.n} · ${AK.esc(p.titulo)}</h3><p>${AK.esc(p.desc || "")}</p></${activo ? "a" : "div"}>`;
+    }).join("") + `</div></div>`).join("");
+})();
+</script>
+</body>
+</html>
