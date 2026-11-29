@@ -22,8 +22,8 @@
 <script>
 (function () {
   const paso = TEMARIO.etapas[0].pasos[0];
-  document.getElementById("temas").innerHTML = paso.partes.map((p) => `<h2 style="margin-top:28px">${AK.esc(p.nombre)}</h2><div class="temas">` +
-    p.temas.map((t) => `<a href="${t.slug}.html"><span class="n">${t.n}</span><b>${AK.esc(t.titulo)}</b><span class="d">${AK.esc(t.d)}</span></a>`).join("") + `</div>`).join("");
+  document.getElementById("temas").innerHTML = paso.partes.map((p) => `<div class="bloque" style="margin-top:46px"><span class="ante">${AK.esc(p.nombre)}</span><div class="temas">` +
+    p.temas.map((t) => `<a href="${t.slug}.html"><span class="n">${t.n}</span><b>${AK.esc(t.titulo)}</b><span class="fl">→</span><span class="d">${AK.esc(t.d)}</span></a>`).join("") + `</div></div>`).join("");
 })();
 </script>
 </body>
