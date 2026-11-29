@@ -68,7 +68,7 @@ em { font-family: var(--serif); font-style: italic; color: var(--blanco); font-v
 :focus-visible { outline: 2px solid var(--oro); outline-offset: 2px; border-radius: 6px; }
 
 /* ---------------- Barra superior ---------------- */
-.top { position: sticky; top: 0; z-index: 30; height: var(--top); background: rgba(11,11,12,.72); backdrop-filter: saturate(140%) blur(14px); -webkit-backdrop-filter: saturate(140%) blur(14px); border-bottom: 1px solid var(--line); }
+.top { position: sticky; top: 0; z-index: 30; height: var(--top); background: rgba(11,11,12,.9); backdrop-filter: saturate(140%) blur(14px); -webkit-backdrop-filter: saturate(140%) blur(14px); border-bottom: 1px solid var(--line); }
 .top-in { max-width: var(--ancho); height: 100%; margin: 0 auto; padding: 0 28px; display: flex; align-items: center; gap: 18px; }
 .top a.marca { display: flex; align-items: center; gap: 12px; }
 .top a.marca img { height: 28px; width: auto; display: block; }
@@ -106,7 +106,7 @@ main { padding: 48px 0 90px; min-width: 0; }
 .cabecera p.lead em { color: var(--text); }
 
 /* Subnavegación fija con las herramientas del tema */
-.indice-local { position: sticky; top: var(--top); z-index: 20; display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 12px 14px; margin: 26px -14px 40px; background: rgba(11,11,12,.86); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); }
+.indice-local { position: sticky; top: var(--top); z-index: 20; display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 12px 14px; margin: 26px -14px 40px; background: rgba(11,11,12,.94); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); }
 .indice-local::-webkit-scrollbar { display: none; }
 .indice-local a { flex: none; font-size: 12.5px; padding: 7px 14px; border-radius: 999px; color: var(--muted); background: var(--s1); border: 1px solid var(--line); transition: all .2s var(--ease); white-space: nowrap; }
 .indice-local a:hover { color: var(--blanco); border-color: var(--line-2); }
